@@ -31,5 +31,5 @@
 ## References
 次の記事や文献からポジティブな影響を受けています。ありがとう。また、これらの記事や文献に触れるきっかけを提供してくれた全ての皆様に感謝します。
 
-- [Mistry et al.: Analyzing Government Use of GitHub for Collaboration: An Empirical Approach to Measuring Open Government and Open Collaboration](https://uwspace.uwaterloo.ca/bitstream/handle/10012/15666/Mistry_Jaydeep.pdf)
-- [関 治之 × 市谷聡啓 ～組織を芯からアジャイルにする対談～ 後編 ＠シン・アジャイルコミュニティ](https://redjourney.jp/reading/articles/2022/10/12/shinagile-taidan0816-2/)
+- [Mistry et al.: Analyzing Government Use of GitHub for Collaboration: An Empirical Approach to Measuring Open Government and Open Collaboration](https://uwspace.uwaterloo.ca/bitstream/handle/10012/15666/Mistry_Jaydeep.pdf) aliased [[Mistry論文]]
+- [関 治之 × 市谷聡啓 ～組織を芯からアジャイルにする対談～ 後編 ＠シン・アジャイルコミュニティ](https://redjourney.jp/reading/articles/2022/10/12/shinagile-taidan0816-2/) aliased [[関市谷対談]]
