@@ -21,7 +21,7 @@
 ### 政府相互運用性フレームワーク(GIF)
 [政府相互運用性フレームワーク（GIF）](https://www.digital.go.jp/policies/data_strategy_government_interoperability_framework/) は Github で公開されています。
 
-ただし、オペレーションは GitHub ネイティブではありません。オペレーションについては、[リポジトリ](https://github.com/JDA-DM/GIF)で次のように説明されています。
+ただし、[[オペレーション]]は GitHub ネイティブではありません。[[オペレーション]]については、[リポジトリ](https://github.com/JDA-DM/GIF)で次のように説明されています。
 >現在、当該GitHubでのご意見やご質問(Issues)、資材変更(Pull Request)などの受付は行なっておりません。 お問い合わせについては、専用のフォームやメールをご利用ください。
 
 ### 地理院地図
