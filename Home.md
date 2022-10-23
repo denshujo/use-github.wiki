@@ -38,6 +38,12 @@ https://github.com/tokyo-digitaltwin
 [gsimaps (地理院地図)](https://github.com/gsi-cyberjapan/gsimaps)は 2022年10月時点で 1300 コミットを重ねています。
 プルリクエストをマージできた例もありますが、他方で、「いただいたご提案は今後の参考とさせていただきます。」という対応でクローズしているプルリクエストも多数あります。
 
+## 米国の政府内での実践例
+### [[Federalist]]
+GitHub と[[オブジェクトストレージ]]で[[スタティック]]にサイトをホストする方法のようです。
+- https://cloud.gov/pages/
+- https://github.com/cloud-gov/pages-core
+
 ## 動画
 - [Alvand Salehi: The People's Code - GitHub Universe 2016](https://www.youtube.com/watch?v=z_4B9oVGa3k) - "This is your code. This is our code. This is the people's code."
 - [CfA Summit 2013 | What Github Teaches Us About Government | Ben Balter](https://www.youtube.com/watch?v=Owq6K79ZBy8)
